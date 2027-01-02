@@ -17,6 +17,6 @@ permissions:
 
 jobs:
   build:
-    uses: cuioss/cuioss-organization/.github/workflows/reusable-npm-build.yml@7a0807a52678f0f1d56a40897bf1d07cb4cf002e # v0.54.1 # main after v0.51.0
+    uses: cuioss/cuioss-organization/.github/workflows/reusable-npm-build.yml@fdc524a1fdf6360fcafc16244ccd58d8e096bf63 # v0.54.2 # main after v0.51.0
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
